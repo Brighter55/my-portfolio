@@ -36,7 +36,7 @@ export const site = {
   email: 'sriphrakhunpiyawit@gmail.com', // TODO(owner): real email
   contactEmail: 'sriphrakhunpiyawit@gmail.com', // TODO(owner): real email
   /** Local PDF served from frontend/public/ at the site root. */
-  resumeUrl: '/my-resume.pdf',
+  resumeUrl: '/12-27-2026-resume-no-phone.pdf',
   linkedinUrl: 'https://www.linkedin.com/in/piyawit-sriphrakhun-a3956335a/', // TODO(owner): verify
   githubUrl: 'https://github.com/Brighter55', // TODO(owner): verify
 } as const
